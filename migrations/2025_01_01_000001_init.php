@@ -1,0 +1,1 @@
+<?php // Migration init ?>
